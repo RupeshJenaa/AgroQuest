@@ -1,0 +1,191 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Gamified Sustainable Farming Platform Design System
+Nature-inspired colors, gradients, and tokens for agricultural gamification
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Base colors - Light earthy background */
+    --background: 45 15% 97%;
+    --foreground: 120 25% 15%;
+
+    /* Cards with subtle earth tone */
+    --card: 0 0% 100%;
+    --card-foreground: 120 25% 15%;
+
+    /* Popover styling */
+    --popover: 0 0% 100%;
+    --popover-foreground: 120 25% 15%;
+
+    /* Primary - Rich forest green for main actions */
+    --primary: 120 45% 25%;
+    --primary-foreground: 0 0% 98%;
+    --primary-glow: 120 45% 35%;
+
+    /* Secondary - Warm earth brown */
+    --secondary: 30 25% 85%;
+    --secondary-foreground: 30 45% 25%;
+
+    /* Muted tones */
+    --muted: 60 15% 92%;
+    --muted-foreground: 120 15% 45%;
+
+    /* Accent - Vibrant nature green */
+    --accent: 150 60% 50%;
+    --accent-foreground: 0 0% 98%;
+
+    /* Success/Growth green */
+    --success: 140 65% 45%;
+    --success-foreground: 0 0% 98%;
+
+    /* Warning - Golden harvest */
+    --warning: 45 95% 55%;
+    --warning-foreground: 45 45% 15%;
+
+    /* Destructive - Muted red */
+    --destructive: 0 65% 55%;
+    --destructive-foreground: 0 0% 98%;
+
+    /* Borders and inputs */
+    --border: 120 20% 85%;
+    --input: 120 20% 90%;
+    --ring: 120 45% 25%;
+
+    /* Gamification colors */
+    --badge-gold: 45 95% 60%;
+    --badge-silver: 210 15% 75%;
+    --badge-bronze: 25 65% 55%;
+    --progress-bg: 120 25% 90%;
+    --progress-fill: 120 60% 45%;
+
+    /* Sky and water tones */
+    --sky: 200 70% 65%;
+    --water: 200 85% 45%;
+    
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)));
+    --gradient-nature: linear-gradient(135deg, hsl(var(--accent)), hsl(var(--success)));
+    --gradient-earth: linear-gradient(135deg, hsl(30 45% 65%), hsl(30 35% 45%));
+    --gradient-sky: linear-gradient(135deg, hsl(var(--sky)), hsl(var(--water)));
+    --gradient-hero: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--accent)) 50%, hsl(var(--success)) 100%);
+
+    /* Shadows and effects */
+    --shadow-soft: 0 2px 8px hsla(var(--foreground), 0.1);
+    --shadow-nature: 0 4px 16px hsla(var(--accent), 0.2);
+    --shadow-glow: 0 0 20px hsla(var(--accent), 0.3);
+
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --bounce-in: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark theme - Night forest/earth tones */
+    --background: 120 15% 8%;
+    --foreground: 120 20% 95%;
+
+    --card: 120 10% 12%;
+    --card-foreground: 120 20% 95%;
+
+    --popover: 120 10% 12%;
+    --popover-foreground: 120 20% 95%;
+
+    /* Primary - Softer forest green for dark mode */
+    --primary: 120 40% 65%;
+    --primary-foreground: 120 25% 15%;
+    --primary-glow: 120 45% 55%;
+
+    --secondary: 120 8% 20%;
+    --secondary-foreground: 120 20% 85%;
+
+    --muted: 120 8% 15%;
+    --muted-foreground: 120 15% 65%;
+
+    /* Accent - Vibrant but softer nature green for dark */
+    --accent: 150 50% 60%;
+    --accent-foreground: 120 25% 15%;
+
+    /* Success/Growth green - adjusted for dark */
+    --success: 140 55% 55%;
+    --success-foreground: 120 25% 15%;
+
+    /* Warning - Softer golden harvest for dark */
+    --warning: 45 85% 65%;
+    --warning-foreground: 45 45% 15%;
+
+    --destructive: 0 55% 65%;
+    --destructive-foreground: 0 25% 15%;
+
+    --border: 120 15% 25%;
+    --input: 120 10% 18%;
+    --ring: 120 40% 65%;
+
+    /* Dark theme gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(120 25% 20%), hsl(120 35% 25%));
+    --gradient-nature: linear-gradient(135deg, hsl(150 45% 35%), hsl(140 50% 40%));
+    --gradient-earth: linear-gradient(135deg, hsl(30 35% 25%), hsl(30 25% 20%));
+    --gradient-sky: linear-gradient(135deg, hsl(200 45% 35%), hsl(200 55% 30%));
+    --gradient-hero: linear-gradient(135deg, hsl(120 25% 15%) 0%, hsl(150 35% 25%) 50%, hsl(140 40% 30%) 100%);
+
+    /* Dark theme shadows */
+    --shadow-soft: 0 2px 8px hsla(0, 0%, 0%, 0.3);
+    --shadow-nature: 0 4px 16px hsla(150, 45%, 25%, 0.3);
+    --shadow-glow: 0 0 20px hsla(150, 45%, 35%, 0.4);
+
+    /* Sidebar dark theme */
+    --sidebar-background: 120 15% 10%;
+    --sidebar-foreground: 120 20% 90%;
+    --sidebar-primary: 120 40% 65%;
+    --sidebar-primary-foreground: 120 25% 15%;
+    --sidebar-accent: 120 10% 15%;
+    --sidebar-accent-foreground: 120 20% 85%;
+    --sidebar-border: 120 15% 20%;
+    --sidebar-ring: 120 40% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  /* Dark mode navbar fix */
+  .dark nav {
+    @apply bg-background/80 backdrop-blur-md border-border;
+  }
+
+  .dark .bg-white\/80 {
+    @apply bg-background/80;
+  }
+
+  /* Ensure proper dark mode inheritance */
+  .dark {
+    color-scheme: dark;
+  }
+}
