@@ -81,24 +81,24 @@ Healthy soil supports biodiversity, filters water, stores carbon, and provides e
 
 Essential soil tests include:
 
-**pH Testing:**
+- pH Testing:
 • Measures soil acidity/alkalinity
 • Affects nutrient availability
 • Most crops prefer pH 6.0-7.0
 • Test every 2-3 years
 
-**Nutrient Analysis:**
+- Nutrient Analysis:
 • Nitrogen (N) - for leaf growth
 • Phosphorus (P) - for root development
 • Potassium (K) - for disease resistance
 • Secondary nutrients: Calcium, Magnesium, Sulfur
 
-**Organic Matter Content:**
+- Organic Matter Content:
 • Indicates soil biological activity
 • Affects water retention
 • Improves soil structure
 
-**Soil Compaction:**
+- Soil Compaction:
 • Use penetrometer or simple tools
 • Check for hardpan layers
 • Affects root penetration and water movement`,
@@ -118,31 +118,31 @@ Essential soil tests include:
         title: 'Improving Soil Health Naturally',
         content: `There are many organic and sustainable methods to improve soil health:
 
-**Organic Matter Addition:**
+- Organic Matter Addition:
 • Compost - well-decomposed organic materials
 • Manure - aged animal waste (6+ months)
 • Crop residues - leave stubble and roots
 • Green manures - cover crops incorporated into soil
 
-**Cover Cropping:**
+- Cover Cropping:
 • Plant between main crop seasons
 • Prevents erosion and nutrient loss
 • Adds organic matter when incorporated
 • Examples: crimson clover, winter rye, buckwheat
 
-**Crop Rotation:**
+- Crop Rotation:
 • Breaks pest and disease cycles
 • Different crops have different nutrient needs
 • Legumes fix nitrogen naturally
 • Improves soil structure diversity
 
-**Reduced Tillage:**
+- Reduced Tillage:
 • Minimizes soil disturbance
 • Preserves soil structure
 • Maintains beneficial organisms
 • Reduces erosion risk
 
-**Biological Amendments:**
+- Biological Amendments:
 • Mycorrhizal fungi inoculants
 • Beneficial bacteria
 • Compost tea applications
@@ -171,14 +171,14 @@ Essential soil tests include:
         title: 'Water Conservation Principles',
         content: `Water is a precious resource in agriculture. Efficient water use not only conserves this vital resource but also saves costs and improves crop performance.
 
-**Core Principles:**
+- Core Principles:
 • Use the right amount of water at the right time
 • Minimize water loss through evaporation and runoff
 • Improve soil water-holding capacity
 • Match water application to crop needs
 • Monitor soil moisture levels
 
-**Benefits of Water Conservation:**
+- Benefits of Water Conservation:
 • Reduced water costs
 • Better root development
 • Improved nutrient uptake
@@ -186,7 +186,7 @@ Essential soil tests include:
 • Environmental protection
 • Increased farm profitability
 
-**Water Cycle Understanding:**
+- Water Cycle Understanding:
 • Precipitation and irrigation inputs
 • Evapotranspiration losses
 • Runoff and deep percolation
@@ -211,24 +211,24 @@ Essential soil tests include:
 • Reduces weed growth
 • Minimizes disease from wet foliage
 
-**Mulching:**
+- Mulching:
 • Organic mulches: straw, leaves, grass clippings
 • Plastic mulches for warm-season crops
 • Reduces evaporation by 50-70%
 • Suppresses weeds and moderates soil temperature
 
-**Soil Improvement:**
+- Soil Improvement:
 • Add organic matter to increase water retention
 • Improve soil structure for better infiltration
 • Reduce compaction to allow root penetration
 
-**Rainwater Harvesting:**
+- Rainwater Harvesting:
 • Collect and store rainfall
 • Reduce dependency on irrigation
 • Simple roof collection systems
 • Pond and tank storage options
 
-**Alternate Wetting and Drying (AWD):**
+- Alternate Wetting and Drying (AWD):
 • Especially effective for rice cultivation
 • Allows soil to dry between irrigations
 • Reduces methane emissions
@@ -257,23 +257,23 @@ Essential soil tests include:
         title: 'Integrated Pest Management (IPM)',
         content: `Integrated Pest Management is a holistic approach that combines multiple strategies to manage pests effectively while minimizing environmental impact.
 
-**IPM Principles:**
+- IPM Principles:
 • Prevention is better than cure
 • Monitor pest populations regularly
 • Use economic thresholds for treatment decisions
 • Combine multiple control methods
 • Minimize pesticide resistance development
 
-**IPM Pyramid (in order of preference):**
+- IPM Pyramid (in order of preference):
 1. **Cultural Controls** - crop rotation, resistant varieties
 2. **Biological Controls** - natural enemies, beneficial insects
 3. **Mechanical Controls** - traps, barriers, cultivation
 4. **Chemical Controls** - organic pesticides as last resort
 
-**Economic Threshold:**
+- Economic Threshold:
 The pest density at which control measures should be applied to prevent economic loss. Not all pest presence requires treatment.
 
-**Monitoring Methods:**
+- Monitoring Methods:
 • Visual scouting and inspection
 • Pheromone traps for insects
 • Yellow sticky traps
@@ -294,30 +294,30 @@ The pest density at which control measures should be applied to prevent economic
         id: 'organic-methods',
         title: 'Organic Control Methods',
         content: `**Biological Controls:**
-• **Beneficial Insects:**
+• Beneficial Insects:
   - Ladybugs for aphid control
   - Lacewings for soft-bodied insects
   - Parasitic wasps for caterpillars
   - Predatory mites for spider mites
 
-• **Microbial Pesticides:**
+• Microbial Pesticides:
   - Bacillus thuringiensis (Bt) for caterpillars
   - Beauveria bassiana for various insects
   - Trichoderma for soil-borne diseases
 
-**Organic Sprays:**
-• **Neem Oil:** Disrupts insect feeding and development
-• **Insecticidal Soap:** Damages soft-bodied insects
-• **Diatomaceous Earth:** Physical damage to insects
-• **Essential Oils:** Rosemary, peppermint for repelling pests
+- Organic Sprays:
+• Neem Oil: Disrupts insect feeding and development
+• Insecticidal Soap: Damages soft-bodied insects
+• Diatomaceous Earth: Physical damage to insects
+• Essential Oils: Rosemary, peppermint for repelling pests
 
-**Cultural Practices:**
-• **Crop Rotation:** Breaks pest life cycles
-• **Companion Planting:** Marigolds, basil repel pests
-• **Sanitation:** Remove diseased plants promptly
-• **Timing:** Plant when pest pressure is low
+- Cultural Practices:
+• Crop Rotation: Breaks pest life cycles
+• Companion Planting: Marigolds, basil repel pests
+• Sanitation: Remove diseased plants promptly
+• Timing: Plant when pest pressure is low
 
-**Physical Barriers:**
+- Physical Barriers:
 • Row covers for flying insects
 • Copper strips for slugs and snails
 • Mulch to prevent soil-dwelling pests

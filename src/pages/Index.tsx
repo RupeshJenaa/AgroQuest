@@ -12,6 +12,7 @@ import { LeaderboardCard } from "@/components/LeaderboardCard"
 import { SoilPHGame } from "@/components/SoilPHGame"
 import { PestControlGame } from "@/components/PestControlGame"
 import { LearningResource } from "@/components/LearningResource"
+import { ClimateInsights } from "@/components/ClimateInsights"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Sprout, Users, Trophy, BookOpen, Target } from "lucide-react"
@@ -303,7 +304,7 @@ const Index = () => {
               </div>
 
               <div className="hidden md:flex items-center gap-6">
-                <Button variant="ghost" onClick={() => setCurrentTab("dashboard")}>
+                <Button variant="ghost" onClick={() => navigate("/dashboard")}>
                   Dashboard
                 </Button>
                 <Button variant="ghost" onClick={() => setCurrentTab("missions")}>
@@ -312,7 +313,7 @@ const Index = () => {
                 <Button variant="ghost" onClick={() => setCurrentTab("community")}>
                   Community
                 </Button>
-                <Button variant="ghost" onClick={() => setCurrentTab("learning")}>
+                <Button variant="ghost" onClick={() => navigate("/learning")}>
                   Learning
                 </Button>
                 <Button variant="ghost" onClick={() => setCurrentTab("about")}>
@@ -452,8 +453,60 @@ const Index = () => {
                   </div>
                 </div>
 
-                <Button variant="outline" className="w-full bg-transparent" onClick={() => setCurrentTab('learning')}>
+                <Button variant="outline" className="w-full bg-transparent" onClick={() => navigate('/learning')}>
                   View All Resources
+                </Button>
+              </CardContent>
+            </Card>
+          </section>
+
+          {/* Climate Insights Section */}
+          <section className="mt-12">
+            <div className="flex items-center justify-between mb-6">
+              <h2 className="text-2xl font-bold text-foreground">Local Climate Insights</h2>
+              <Button variant="outline" onClick={() => navigate('/climate')}>
+                <Target className="h-4 w-4 mr-2" />
+                View Full Climate Data
+              </Button>
+            </div>
+            
+            <Card className="shadow-soft">
+              <CardHeader>
+                <CardTitle className="flex items-center gap-2">
+                  <Trophy className="h-6 w-6 text-primary" />
+                  Weather-Based Farming Recommendations
+                </CardTitle>
+                <CardDescription>Real-time insights to optimize your farming decisions</CardDescription>
+              </CardHeader>
+              <CardContent>
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                  <div className="p-4 bg-blue-50 dark:bg-blue-950/20 rounded-lg border border-blue-200 dark:border-blue-800">
+                    <div className="flex items-center gap-2 text-blue-600 dark:text-blue-400 mb-2">
+                      <Trophy className="h-5 w-5" />
+                      <span className="font-medium">Rain Alert</span>
+                    </div>
+                    <p className="text-sm text-muted-foreground">Rain expected tomorrow — reduce irrigation by 70%</p>
+                  </div>
+                  
+                  <div className="p-4 bg-green-50 dark:bg-green-950/20 rounded-lg border border-green-200 dark:border-green-800">
+                    <div className="flex items-center gap-2 text-green-600 dark:text-green-400 mb-2">
+                      <Sprout className="h-5 w-5" />
+                      <span className="font-medium">Planting Conditions</span>
+                    </div>
+                    <p className="text-sm text-muted-foreground">Perfect conditions for transplanting this weekend</p>
+                  </div>
+                  
+                  <div className="p-4 bg-orange-50 dark:bg-orange-950/20 rounded-lg border border-orange-200 dark:border-orange-800">
+                    <div className="flex items-center gap-2 text-orange-600 dark:text-orange-400 mb-2">
+                      <Target className="h-5 w-5" />
+                      <span className="font-medium">Harvest Window</span>
+                    </div>
+                    <p className="text-sm text-muted-foreground">Dry conditions next week ideal for grain harvest</p>
+                  </div>
+                </div>
+                
+                <Button variant="outline" className="w-full mt-4" onClick={() => navigate('/climate')}>
+                  Get Detailed Weather Insights
                 </Button>
               </CardContent>
             </Card>
